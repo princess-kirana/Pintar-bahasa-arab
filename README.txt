@@ -10,3 +10,9 @@ KIRANA PINTAR BAHASA ARAB v1.2.0 — CARA UPLOAD KE GITHUB PAGES
 
 MEMPERBARUI: ganti index.html di GitHub. Naikkan nomor versi (VER di index.html dan C di sw.js).
 Catatan: file tetap bisa dibuka langsung tanpa GitHub, tetapi mode pasang/offline hanya jalan lewat https.
+
+MEMBUAT APK (opsional, setelah situs berjalan di https):
+1. Buka pwabuilder.com di Chrome, tempel alamat GitHub Pages Anda, tekan Start.
+2. Pastikan manifest dan service worker terdeteksi (butuh manifest.webmanifest dan sw.js).
+3. Pilih Package for stores > Android > Generate, lalu unduh paketnya (ada file .apk).
+4. Buka file .apk di HP dan izinkan "install dari sumber tidak dikenal". Untuk Play Store dibutuhkan akun developer.
