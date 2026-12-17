@@ -16,3 +16,7 @@ MEMBUAT APK (opsional, setelah situs berjalan di https):
 2. Pastikan manifest dan service worker terdeteksi (butuh manifest.webmanifest dan sw.js).
 3. Pilih Package for stores > Android > Generate, lalu unduh paketnya (ada file .apk).
 4. Buka file .apk di HP dan izinkan "install dari sumber tidak dikenal". Untuk Play Store dibutuhkan akun developer.
+
+SINKRON GITHUB (v1.4.0): buat repo PRIVATE baru. Di GitHub: Settings > Developer settings > Fine-grained tokens > Generate new token,
+pilih hanya repo cadangan, izin Repository permissions > Contents: Read and write. Tempel nama repo (pemilik/nama-repo) dan token di aplikasi:
+Catatan > Sinkron GitHub.
