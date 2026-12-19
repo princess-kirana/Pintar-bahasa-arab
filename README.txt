@@ -20,3 +20,18 @@ MEMBUAT APK (opsional, setelah situs berjalan di https):
 SINKRON GITHUB (v1.4.0): buat repo PRIVATE baru. Di GitHub: Settings > Developer settings > Fine-grained tokens > Generate new token,
 pilih hanya repo cadangan, izin Repository permissions > Contents: Read and write. Tempel nama repo (pemilik/nama-repo) dan token di aplikasi:
 Catatan > Sinkron GitHub.
+
+PLAY STORE (opsional): 1) Selesaikan situs di https dan buat APK/AAB lewat pwabuilder.com.
+2) Daftar akun Google Play Console (biaya pendaftaran sekali bayar). 3) Siapkan kebijakan privasi (situs menyimpan data hanya di perangkat; sinkron GitHub opsional),
+ikon 512px, tangkapan layar, dan deskripsi. 4) Unggah AAB, isi formulir konten (aplikasi anak-anak/edukasi), lalu kirim untuk ditinjau.
+
+BERKAS OPSIONAL DI REPO (dibaca otomatis oleh aplikasi):
+- juz30.json  : data Juz 30 (dibuat lewat tombol "Simpan juz30.json").
+- kata30.json : arti dan latin per kata (tombol "kata30.json").
+- soal.json   : soal buatan guru untuk semua murid (menu Soal Guru).
+- lagu.json   : daftar lagu/audio, mis. [{"judul":"Lagu Hijaiyah","file":"lagu-hijaiyah.mp3","ket":"Alif sampai Ya"}]
+  Unggah berkas mp3-nya ke repo yang sama.
+- Kirana-Pintar-Bahasa-Arab.apk : bila ada, tombol unduh APK aktif otomatis di menu Unduh Aplikasi.
+
+APK OTOMATIS DI GITHUB: buat berkas .github/workflows/build-apk.yml (isi dari berkas build-apk.yml), lalu buka tab Actions > Build APK > Run workflow.
+Setelah selesai (sekitar 5-10 menit), APK ada di Releases > "APK Android". Setiap perubahan index.html membangun ulang APK.
